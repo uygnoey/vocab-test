@@ -330,7 +330,7 @@ body {
   padding: 12px 14px;
   border: 1.5px solid var(--border);
   border-radius: 8px;
-  font-size: 14px;
+  font-size: 16px;
   font-family: 'Noto Sans KR', sans-serif;
   background: var(--light);
   transition: all 0.2s;
@@ -1039,10 +1039,14 @@ function setupOptionClicks() {
 
   document.addEventListener('click', function(e) { handleOptionSelect(e.target); });
 
-  // iOS Safari: touchend for more reliable tap detection
+  // iOS Safari: touchend for more reliable tap detection (q-option only)
   document.addEventListener('touchend', function(e) {
-    if (e.cancelable) e.preventDefault();
-    handleOptionSelect(e.target);
+    var t = e.target;
+    while (t && !t.classList.contains('q-option')) { t = t.parentElement; }
+    if (t) {
+      if (e.cancelable) e.preventDefault();
+      handleOptionSelect(e.target);
+    }
   }, { passive: false });
 }
 
