@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>영어 어휘 테스트</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@700;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<noscript>
+<style>
+  body::before {
+    content: '';
+    display: block;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 99999;
+  }
+  body::after {
+    content: '⚠️ 카카오톡에서는 파일을 직접 열 수 없습니다.\A\A 우측 상단 공유 버튼(⬆️)을 누른 후\A "Safari로 열기"를 선택해주세요.';
+    white-space: pre-wrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    color: #1a1a2e;
+    padding: 32px 28px;
+    border-radius: 16px;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: center;
+    z-index: 100000;
+    max-width: 340px;
+    width: 90%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    font-family: -apple-system, sans-serif;
+  }
+</style>
+</noscript>
+<style>
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --primary: #1a1a2e;
+  --accent: #e94560;
+  --accent2: #0f3460;
+  --success: #2d6a4f;
+  --warning: #e76f51;
+  --border: #e8e4df;
+  --text: #2b2b2b;
+  --muted: #8a8580;
+  --light: #f5f0eb;
+  --gold: #d4a574;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.7;
+  /* iOS scroll fix */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: var(--primary);
+  color: white;
+  padding: 28px 24px 24px;
+  position: relative;
+  overflow: hidden;
+}
+.header::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--gold), var(--accent2));
+}
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+.header .sub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+  margin-top: 4px;
+  font-weight: 300;
+}
+.header .badge {
+  background: var(--accent);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+.test-info {
+  max-width: 720px;
+  margin: 12px auto 0;
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+}
+.test-info span { display: flex; align-items: center; gap: 4px; }
+
+/* ===== MAIN ===== */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 100px;
+}
+
+/* ===== LOGIN ===== */
+.login-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+}
+.login-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 40px 32px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+}
+.login-card h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+.login-card p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.input-group input[type="text"] {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--light);
+  transition: border-color 0.2s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.input-group input[type="text"]:focus {
+  outline: none;
+  border-color: var(--accent2);
+  background: white;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: 'Noto Sans KR', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+  /* iOS button fix */
+  -webkit-appearance: none;
+  appearance: none;
+  touch-action: manipulation;
+}
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+.btn-primary:hover { background: #2a2a4e; }
+.btn-primary:active { background: #2a2a4e; transform: scale(0.98); }
+.btn-accent {
+  background: var(--accent);
+  color: white;
+}
+.btn-accent:hover { opacity: 0.9; }
+.btn-kakao {
+  background: #FEE500;
+  color: #191919;
+}
+.btn-kakao:hover { background: #f5dc00; }
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border: 1.5px solid var(--border);
+}
+.btn-outline:hover { background: var(--light); }
+
+/* ===== GRADE SELECT ===== */
+.grade-select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  font-size: 16px;
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--light);
+  color: var(--text);
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238a8580' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+  margin-bottom: 32px;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--primary);
+}
+.section-num {
+  width: 32px;
+  height: 32px;
+  background: var(--primary);
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 14px;
+  font-family: 'JetBrains Mono', monospace;
+}
+.section-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+.section-desc {
+  font-size: 11px;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+/* ===== QUESTIONS ===== */
+.question-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 12px;
+  position: relative;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.question-card.correct {
+  border-color: var(--success);
+  background: #f0faf4;
+}
+.question-card.wrong {
+  border-color: var(--accent);
+  background: #fef5f5;
+}
+.q-number {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.q-number .passage-tag {
+  background: var(--accent2);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  margin-left: 8px;
+}
+.q-prompt {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  line-height: 1.8;
+}
+.q-prompt .underline-word {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.q-prompt .eng-word {
+  font-weight: 700;
+  color: var(--accent2);
+  font-size: 17px;
+}
+.q-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Noto Sans KR', sans-serif;
+  background: var(--light);
+  transition: all 0.2s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.q-input:focus {
+  outline: none;
+  border-color: var(--accent2);
+  background: white;
+}
+.q-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.q-option {
+  padding: 12px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s;
+  background: white;
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+  /* iOS 탭 하이라이트 제거 */
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.q-option:active { opacity: 0.8; }
+.q-option.selected {
+  border-color: var(--accent2);
+  background: var(--accent2);
+  color: white;
+  font-weight: 600;
+}
+.q-option.selected-correct {
+  border-color: var(--success);
+  background: var(--success);
+  color: white;
+}
+.q-option.selected-wrong {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+}
+.q-option.show-correct {
+  border-color: var(--success);
+  background: #e8f5e9;
+  color: var(--success);
+  font-weight: 700;
+}
+
+/* Feedback */
+.feedback {
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  display: none;
+  line-height: 1.6;
+}
+.feedback.show { display: block; }
+.feedback.correct-fb { background: #e8f5e9; color: var(--success); }
+.feedback.wrong-fb { background: #fce4ec; color: #c62828; }
+
+/* ===== TIMER BAR ===== */
+.timer-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+  transition: width 1s linear;
+  z-index: 1000;
+}
+
+/* ===== SUBMIT ===== */
+.submit-area {
+  text-align: center;
+  padding: 20px 0;
+}
+.submit-area .btn { max-width: 320px; }
+
+/* ===== RESULT ===== */
+.result-screen { display: none; }
+.result-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+  margin-bottom: 24px;
+}
+.result-hero {
+  background: var(--primary);
+  color: white;
+  padding: 32px 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.result-hero::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: radial-gradient(circle at 30% 70%, rgba(233,69,96,0.15), transparent 50%),
+              radial-gradient(circle at 70% 30%, rgba(15,52,96,0.2), transparent 50%);
+}
+.result-hero > * { position: relative; }
+.result-hero .student-name { font-size: 14px; color: rgba(255,255,255,0.6); margin-bottom: 4px; }
+.result-hero .score-big {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1;
+  margin: 12px 0 8px;
+}
+.result-hero .score-label { font-size: 13px; color: rgba(255,255,255,0.5); }
+.result-hero .grade-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.grade-A { background: #ffd700; color: #333; }
+.grade-B { background: #c0c0c0; color: #333; }
+.grade-C { background: #cd7f32; color: white; }
+.grade-D { background: var(--accent); color: white; }
+
+.result-breakdown { padding: 24px; }
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.breakdown-row:last-child { border-bottom: none; }
+.breakdown-label { color: var(--muted); }
+.breakdown-value { font-weight: 700; }
+.breakdown-bar {
+  flex: 1;
+  height: 6px;
+  background: var(--light);
+  border-radius: 3px;
+  margin: 0 16px;
+  overflow: hidden;
+}
+.breakdown-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 1s ease;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* ===== TEACHER DASHBOARD ===== */
+.teacher-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-appearance: none;
+  touch-action: manipulation;
+}
+.teacher-panel {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 200;
+  justify-content: center;
+  align-items: flex-end;
+}
+.teacher-panel.show { display: flex; }
+.teacher-sheet {
+  background: white;
+  border-radius: 20px 20px 0 0;
+  width: 100%;
+  max-width: 720px;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 24px;
+  animation: slideUp 0.3s ease;
+  -webkit-overflow-scrolling: touch;
+}
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+.teacher-sheet h3 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.teacher-sheet .close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--muted);
+  -webkit-appearance: none;
+}
+.score-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.score-table th {
+  background: var(--primary);
+  color: white;
+  padding: 10px 12px;
+  text-align: left;
+  font-weight: 600;
+}
+.score-table th:first-child { border-radius: 8px 0 0 0; }
+.score-table th:last-child { border-radius: 0 8px 0 0; }
+.score-table td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
+.score-table tr:nth-child(even) { background: var(--light); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .header h1 { font-size: 18px; }
+  .q-options { grid-template-columns: 1fr; }
+  .result-hero .score-big { font-size: 52px; }
+  .container { padding: 16px 12px 80px; }
+}
+
+/* ===== ANIMATIONS ===== */
+.fade-in { animation: fadeIn 0.4s ease forwards; opacity: 0; }
+@keyframes fadeIn { to { opacity: 1; } }
+.question-card { animation: fadeIn 0.4s ease forwards; }
+.question-card:nth-child(1) { animation-delay: 0.05s; }
+.question-card:nth-child(2) { animation-delay: 0.1s; }
+.question-card:nth-child(3) { animation-delay: 0.15s; }
+.question-card:nth-child(4) { animation-delay: 0.2s; }
+.question-card:nth-child(5) { animation-delay: 0.25s; }
+
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="timer-bar" id="timerBar" style="width: 100%"></div>
+
+<div class="header">
+  <div class="header-top">
+    <div>
+      <h1>Vocabulary Test</h1>
+      <div class="sub">2022학년도 3월 고1 전국연합학력평가</div>
+    </div>
+    <div class="badge">A형 · 22 · 23 · 24</div>
+  </div>
+  <div class="test-info">
+    <span>📝 15문항</span>
+    <span>⏱ 제한시간 10분</span>
+    <span id="dateDisplay"></span>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ===== LOGIN SCREEN ===== -->
+  <div id="loginScreen" class="login-screen">
+    <div class="login-card">
+      <h2>시험 시작</h2>
+      <p>이름, 학교, 학년을 입력한 후 시작하세요.</p>
+      <div class="input-group">
+        <input type="text" id="studentName" placeholder="이름" autocomplete="off" autocorrect="off" autocapitalize="off">
+        <input type="text" id="studentSchool" placeholder="학교 (예: 구현고)" autocomplete="off" autocorrect="off">
+        <select id="studentGrade" class="grade-select" onchange="selectedGrade=this.value;">
+          <option value="" selected>학년 선택</option>
+          <option value="고1">고1</option>
+          <option value="고2">고2</option>
+          <option value="고3">고3</option>
+        </select>
+      </div>
+      <div id="loginError" style="display:none; color:#e94560; font-size:13px; font-weight:600; margin-bottom:10px; padding:10px; background:#fce4ec; border-radius:8px;"></div>
+      <button type="button" id="startBtn" class="btn btn-primary">시험 시작하기 →</button>
+    </div>
+  </div>
+
+  <!-- ===== TEST SCREEN ===== -->
+  <div id="testScreen" class="hidden">
+
+    <!-- SECTION A: 한글 뜻 쓰기 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">A</div>
+        <div>
+          <div class="section-title">한글 뜻 쓰기</div>
+        </div>
+        <div class="section-desc">각 2점 × 5문항</div>
+      </div>
+
+      <div class="question-card" data-q="a1" data-answer="매우 중요한|중요한">
+        <div class="q-number">Q1 <span class="passage-tag">22번 *</span></div>
+        <div class="q-prompt"><span class="eng-word">vital</span></div>
+        <input class="q-input" type="text" placeholder="한글 뜻을 쓰세요" data-input="a1" autocorrect="off">
+      </div>
+
+      <div class="question-card" data-q="a2" data-answer="수행하다|실행하다">
+        <div class="q-number">Q2 <span class="passage-tag">22번</span></div>
+        <div class="q-prompt"><span class="eng-word">carry out</span></div>
+        <input class="q-input" type="text" placeholder="한글 뜻을 쓰세요" data-input="a2" autocorrect="off">
+      </div>
+
+      <div class="question-card" data-q="a3" data-answer="입자도">
+        <div class="q-number">Q3 <span class="passage-tag">24번</span></div>
+        <div class="q-prompt"><span class="eng-word">granularity</span></div>
+        <input class="q-input" type="text" placeholder="한글 뜻을 쓰세요" data-input="a3" autocorrect="off">
+      </div>
+
+      <div class="question-card" data-q="a4" data-answer="통제|조절">
+        <div class="q-number">Q4 <span class="passage-tag">24번</span></div>
+        <div class="q-prompt"><span class="eng-word">regulation</span></div>
+        <input class="q-input" type="text" placeholder="한글 뜻을 쓰세요" data-input="a4" autocorrect="off">
+      </div>
+
+      <div class="question-card" data-q="a5" data-answer="통찰|통찰력">
+        <div class="q-number">Q5 <span class="passage-tag">22번</span></div>
+        <div class="q-prompt"><span class="eng-word">insight</span></div>
+        <input class="q-input" type="text" placeholder="한글 뜻을 쓰세요" data-input="a5" autocorrect="off">
+      </div>
+    </div>
+
+    <!-- SECTION B: 동의어/반의어 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">B</div>
+        <div>
+          <div class="section-title">동의어 / 반의어</div>
+        </div>
+        <div class="section-desc">각 2점 × 5문항</div>
+      </div>
+
+      <div class="question-card" data-q="b1" data-answer="3">
+        <div class="q-number">Q6 <span class="passage-tag">22번</span></div>
+        <div class="q-prompt">
+          Rest allows the brain to <span class="underline-word">maintain</span> important pathways for memory and insight.<br>
+          <strong>위 밑줄 친 단어의 <em style="color:var(--accent)">반의어</em>로 알맞은 것은?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="b1" data-val="1">preserve</div>
+          <div class="q-option" data-choice="b1" data-val="2">sustain</div>
+          <div class="q-option" data-choice="b1" data-val="3">alter</div>
+          <div class="q-option" data-choice="b1" data-val="4">keep</div>
+        </div>
+        <div class="feedback" data-fb="b1"></div>
+      </div>
+
+      <div class="question-card" data-q="b2" data-answer="1">
+        <div class="q-number">Q7 <span class="passage-tag">22번</span></div>
+        <div class="q-prompt">
+          A <span class="underline-word">lack</span> of sleep causes negative mood changes and increases the risk of serious illness.<br>
+          <strong>위 밑줄 친 단어의 <em style="color:var(--accent)">반의어</em>로 알맞은 것은?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="b2" data-val="1">abundance</div>
+          <div class="q-option" data-choice="b2" data-val="2">deficiency</div>
+          <div class="q-option" data-choice="b2" data-val="3">shortage</div>
+          <div class="q-option" data-choice="b2" data-val="4">scarcity</div>
+        </div>
+        <div class="feedback" data-fb="b2"></div>
+      </div>
+
+      <div class="question-card" data-q="b3" data-answer="4">
+        <div class="q-number">Q8 <span class="passage-tag">24번</span></div>
+        <div class="q-prompt">
+          Having a <span class="underline-word">various</span> vocabulary for emotions is absolutely transformative for well-being.<br>
+          <strong>위 밑줄 친 단어의 <em style="color:var(--accent2)">동의어</em>로 알맞은 것은?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="b3" data-val="1">same</div>
+          <div class="q-option" data-choice="b3" data-val="2">ordinary</div>
+          <div class="q-option" data-choice="b3" data-val="3">limited</div>
+          <div class="q-option" data-choice="b3" data-val="4">diverse</div>
+        </div>
+        <div class="feedback" data-fb="b3"></div>
+      </div>
+
+      <div class="question-card" data-q="b4" data-answer="2">
+        <div class="q-number">Q9 <span class="passage-tag">24번</span></div>
+        <div class="q-prompt">
+          Emotions are not <span class="underline-word">ordinary</span> — they require nuanced understanding and a rich vocabulary to manage.<br>
+          <strong>위 밑줄 친 단어의 <em style="color:var(--accent)">반의어</em>로 알맞은 것은?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="b4" data-val="1">common</div>
+          <div class="q-option" data-choice="b4" data-val="2">extraordinary</div>
+          <div class="q-option" data-choice="b4" data-val="3">normal</div>
+          <div class="q-option" data-choice="b4" data-val="4">plain</div>
+        </div>
+        <div class="feedback" data-fb="b4"></div>
+      </div>
+
+      <div class="question-card" data-q="b5" data-answer="3">
+        <div class="q-number">Q10 <span class="passage-tag">22번</span></div>
+        <div class="q-prompt">
+          <span class="underline-word">Continuous</span> sleep deprivation is a risk factor for serious health problems.<br>
+          <strong>위 밑줄 친 단어의 <em style="color:var(--accent)">반의어</em>로 알맞은 것은?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="b5" data-val="1">constant</div>
+          <div class="q-option" data-choice="b5" data-val="2">lasting</div>
+          <div class="q-option" data-choice="b5" data-val="3">discontinuous</div>
+          <div class="q-option" data-choice="b5" data-val="4">persistent</div>
+        </div>
+        <div class="feedback" data-fb="b5"></div>
+      </div>
+    </div>
+
+    <!-- SECTION C: 영영풀이 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num">C</div>
+        <div>
+          <div class="section-title">영영풀이</div>
+        </div>
+        <div class="section-desc">각 2점 × 5문항</div>
+      </div>
+
+      <div class="question-card" data-q="c1" data-answer="2">
+        <div class="q-number">Q11 <span class="passage-tag">24번</span></div>
+        <div class="q-prompt">
+          "To recognize or point out the difference between two or more things"<br>
+          <strong>위 영영풀이에 해당하는 단어는?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="c1" data-val="1">recognize</div>
+          <div class="q-option" data-choice="c1" data-val="2">distinguish</div>
+          <div class="q-option" data-choice="c1" data-val="3">communicate</div>
+          <div class="q-option" data-choice="c1" data-val="4">label</div>
+        </div>
+        <div class="feedback" data-fb="c1"></div>
+      </div>
+
+      <div class="question-card" data-q="c2" data-answer="4">
+        <div class="q-number">Q12 <span class="passage-tag">23번</span></div>
+        <div class="q-prompt">
+          "To have an effect on the character, development, or behavior of someone or something"<br>
+          <strong>위 영영풀이에 해당하는 단어는?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="c2" data-val="1">operate</div>
+          <div class="q-option" data-choice="c2" data-val="2">predict</div>
+          <div class="q-option" data-choice="c2" data-val="3">plant</div>
+          <div class="q-option" data-choice="c2" data-val="4">influence</div>
+        </div>
+        <div class="feedback" data-fb="c2"></div>
+      </div>
+
+      <div class="question-card" data-q="c3" data-answer="1">
+        <div class="q-number">Q13 <span class="passage-tag">22번</span></div>
+        <div class="q-prompt">
+          "To make something possible or give someone the means to do something"<br>
+          <strong>위 영영풀이에 해당하는 단어는?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="c3" data-val="1">enable</div>
+          <div class="q-option" data-choice="c3" data-val="2">maintain</div>
+          <div class="q-option" data-choice="c3" data-val="3">reveal</div>
+          <div class="q-option" data-choice="c3" data-val="4">cause</div>
+        </div>
+        <div class="feedback" data-fb="c3"></div>
+      </div>
+
+      <div class="question-card" data-q="c4" data-answer="3">
+        <div class="q-number">Q14 <span class="passage-tag">23번</span></div>
+        <div class="q-prompt">
+          "A plant such as wheat, rice, or fruit that is grown in large quantities for food"<br>
+          <strong>위 영영풀이에 해당하는 단어는?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="c4" data-val="1">soil</div>
+          <div class="q-option" data-choice="c4" data-val="2">monsoon</div>
+          <div class="q-option" data-choice="c4" data-val="3">crop</div>
+          <div class="q-option" data-choice="c4" data-val="4">climate</div>
+        </div>
+        <div class="feedback" data-fb="c4"></div>
+      </div>
+
+      <div class="question-card" data-q="c5" data-answer="2">
+        <div class="q-number">Q15 <span class="passage-tag">24번</span></div>
+        <div class="q-prompt">
+          "The state of being real or having objective reality; the fact of existing"<br>
+          <strong>위 영영풀이에 해당하는 단어는?</strong>
+        </div>
+        <div class="q-options">
+          <div class="q-option" data-choice="c5" data-val="1">process</div>
+          <div class="q-option" data-choice="c5" data-val="2">existence</div>
+          <div class="q-option" data-choice="c5" data-val="3">regulation</div>
+          <div class="q-option" data-choice="c5" data-val="4">emotion</div>
+        </div>
+        <div class="feedback" data-fb="c5"></div>
+      </div>
+    </div>
+
+    <div class="submit-area">
+      <button type="button" class="btn btn-accent" onclick="submitTest()" id="submitBtn">✅ 제출하기</button>
+      <p style="font-size:12px; color:var(--muted); margin-top:8px;" id="timerText">남은 시간: 10:00</p>
+    </div>
+  </div>
+
+  <!-- ===== RESULT SCREEN ===== -->
+  <div id="resultScreen" class="result-screen">
+    <div class="result-card">
+      <div class="result-hero">
+        <div class="student-name" id="resultName"></div>
+        <div style="font-size:12px; color:rgba(255,255,255,0.4);"><span id="resultTestInfo"></span></div>
+        <div class="score-big" id="resultScore"></div>
+        <div class="score-label">/ 30점</div>
+        <div class="grade-badge" id="resultGrade"></div>
+      </div>
+      <div class="result-breakdown">
+        <div class="breakdown-row">
+          <span class="breakdown-label">A. 한글 뜻 쓰기</span>
+          <div class="breakdown-bar"><div class="breakdown-fill" id="barA" style="width:0; background:var(--accent2);"></div></div>
+          <span class="breakdown-value" id="scoreA"></span>
+        </div>
+        <div class="breakdown-row">
+          <span class="breakdown-label">B. 동의어/반의어</span>
+          <div class="breakdown-bar"><div class="breakdown-fill" id="barB" style="width:0; background:var(--accent);"></div></div>
+          <span class="breakdown-value" id="scoreB"></span>
+        </div>
+        <div class="breakdown-row">
+          <span class="breakdown-label">C. 영영풀이</span>
+          <div class="breakdown-bar"><div class="breakdown-fill" id="barC" style="width:0; background:var(--gold);"></div></div>
+          <span class="breakdown-value" id="scoreC"></span>
+        </div>
+        <div class="breakdown-row" style="border-top:2px solid var(--primary); padding-top:16px; margin-top:4px;">
+          <span class="breakdown-label" style="font-weight:700; color:var(--text);">소요시간</span>
+          <span class="breakdown-value" id="resultTime"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-group">
+      <div id="sheetStatus" style="display:none; text-align:center; font-size:13px; padding:10px; background:var(--light); border-radius:8px; margin-bottom:4px;"></div>
+      <button type="button" class="btn btn-kakao" onclick="shareKakao()">💬 카카오톡으로 성적표 보내기</button>
+      <button type="button" class="btn btn-primary" onclick="downloadReport()">📥 성적표 이미지 저장</button>
+      <button type="button" class="btn btn-outline" onclick="showAnswers()">📋 오답 확인하기</button>
+    </div>
+
+    <div id="answerReview" class="hidden" style="margin-top:24px;"></div>
+  </div>
+
+</div>
+
+<!-- Teacher Button -->
+<button type="button" class="teacher-toggle" onclick="toggleTeacher()" title="교사용 대시보드">👩‍🏫</button>
+
+<!-- Teacher Panel -->
+<div class="teacher-panel" id="teacherPanel">
+  <div class="teacher-sheet">
+    <h3>
+      📊 교사용 성적 대시보드
+      <button type="button" class="close-btn" onclick="toggleTeacher()">✕</button>
+    </h3>
+    <div style="display:flex; gap:8px; margin-bottom:16px;">
+      <button type="button" class="btn btn-outline" style="flex:1; padding:10px;" onclick="exportCSV()">📥 CSV 다운로드</button>
+      <button type="button" class="btn btn-outline" style="flex:1; padding:10px; color:var(--accent);" onclick="clearAllScores()">🗑 초기화</button>
+    </div>
+    <div id="teacherStats" style="display:flex; gap:12px; margin-bottom:16px;">
+      <div style="flex:1; background:var(--light); padding:14px; border-radius:10px; text-align:center;">
+        <div style="font-size:24px; font-weight:900;" id="statCount">0</div>
+        <div style="font-size:11px; color:var(--muted);">응시자</div>
+      </div>
+      <div style="flex:1; background:var(--light); padding:14px; border-radius:10px; text-align:center;">
+        <div style="font-size:24px; font-weight:900;" id="statAvg">-</div>
+        <div style="font-size:11px; color:var(--muted);">평균</div>
+      </div>
+      <div style="flex:1; background:var(--light); padding:14px; border-radius:10px; text-align:center;">
+        <div style="font-size:24px; font-weight:900;" id="statHigh">-</div>
+        <div style="font-size:11px; color:var(--muted);">최고점</div>
+      </div>
+    </div>
+    <div style="overflow-x:auto;">
+      <table class="score-table" id="scoreTable">
+        <thead>
+          <tr>
+            <th>이름</th><th>학교</th><th>학년</th><th>A</th><th>B</th><th>C</th><th>총점</th><th>시간</th>
+          </tr>
+        </thead>
+        <tbody id="scoreBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<canvas id="reportCanvas" width="600" height="800" style="display:none;"></canvas>
+
+<script>
+// ===== GOOGLE SHEETS 연동 =====
+const GOOGLE_SHEET_URL = 'https://script.google.com/macros/s/AKfycbyvku5IjiLjW4Q4JSCmmoYHo6tn76EQv-8gUiSpy9mpuNsTCJGQhCY_vUAQ_cqaYOf1Xg/exec';
+
+// ===== STATE =====
+var studentInfo = {};
+var timer = null;
+var timeLeft = 600;
+var startTime = null;
+var answers = {};
+var testVersion = 'A형';
+var submitted = false;
+var selectedGrade = ''; // iOS-safe grade storage
+
+// ===== INIT =====
+document.getElementById('dateDisplay').textContent = '📅 ' + new Date().toLocaleDateString('ko-KR');
+
+// ===== LOGIN =====
+function startTest() {
+  var errEl = document.getElementById('loginError');
+  errEl.style.display = 'none';
+
+  var name = document.getElementById('studentName').value.trim();
+  var school = document.getElementById('studentSchool').value.trim();
+  var gradeEl = document.getElementById('studentGrade');
+  var grade = gradeEl.value || '';
+
+  if (!name) { errEl.textContent = '이름을 입력해주세요.'; errEl.style.display = 'block'; return; }
+  if (!school) { errEl.textContent = '학교를 입력해주세요.'; errEl.style.display = 'block'; return; }
+  if (!grade) { errEl.textContent = '학년을 선택해주세요.'; errEl.style.display = 'block'; return; }
+
+  studentInfo = { name: name, school: school, grade: grade };
+
+  document.getElementById('loginScreen').style.display = 'none';
+  var ts = document.getElementById('testScreen');
+  ts.className = '';
+  ts.style.display = 'block';
+
+  startTime = Date.now();
+  startTimer();
+  setupOptionClicks();
+}
+
+// ===== TIMER =====
+function startTimer() {
+  updateTimerDisplay();
+  timer = setInterval(function() {
+    timeLeft--;
+    updateTimerDisplay();
+    var pct = (timeLeft / 600) * 100;
+    document.getElementById('timerBar').style.width = pct + '%';
+    if (timeLeft <= 0) {
+      clearInterval(timer);
+      submitTest();
+    }
+  }, 1000);
+}
+
+function updateTimerDisplay() {
+  var m = Math.floor(timeLeft / 60);
+  var s = timeLeft % 60;
+  var ss = s < 10 ? '0' + s : '' + s;
+  document.getElementById('timerText').textContent = '남은 시간: ' + m + ':' + ss;
+  if (timeLeft <= 60) {
+    document.getElementById('timerText').style.color = 'var(--accent)';
+    document.getElementById('timerText').style.fontWeight = '700';
+  }
+}
+
+// ===== OPTION CLICKS =====
+function setupOptionClicks() {
+  function handleOptionSelect(target) {
+    if (submitted) return;
+    var opt = target;
+    while (opt && !opt.classList.contains('q-option')) {
+      opt = opt.parentElement;
+    }
+    if (!opt) return;
+    var key = opt.getAttribute('data-choice');
+    var val = opt.getAttribute('data-val');
+    var siblings = document.querySelectorAll('[data-choice="' + key + '"]');
+    for (var i = 0; i < siblings.length; i++) {
+      siblings[i].classList.remove('selected');
+    }
+    opt.classList.add('selected');
+    answers[key] = val;
+  }
+
+  document.addEventListener('click', function(e) { handleOptionSelect(e.target); });
+
+  // iOS Safari: touchend for more reliable tap detection
+  document.addEventListener('touchend', function(e) {
+    if (e.cancelable) e.preventDefault();
+    handleOptionSelect(e.target);
+  }, { passive: false });
+}
+
+// ===== SUBMIT =====
+function submitTest() {
+  if (submitted) return;
+  submitted = true;
+  clearInterval(timer);
+
+  var elapsed = Math.floor((Date.now() - startTime) / 1000);
+  var elapsedMin = Math.floor(elapsed / 60);
+  var elapsedSec = elapsed % 60;
+  var timeStr = elapsedMin + '분 ' + elapsedSec + '초';
+
+  var scoreA = 0, scoreB = 0, scoreC = 0;
+  var details = [];
+
+  // Grade Section A
+  for (var i = 1; i <= 5; i++) {
+    var card = document.querySelector('[data-q="a' + i + '"]');
+    var input = document.querySelector('[data-input="a' + i + '"]');
+    var acceptedAnswers = card.dataset.answer.split('|');
+    var userAnswer = input.value.trim().replace(/\s+/g, '');
+
+    var correct = false;
+    for (var j = 0; j < acceptedAnswers.length; j++) {
+      var ans = acceptedAnswers[j].replace(/\s+/g, '');
+      if (userAnswer === ans) { correct = true; break; }
+      if (userAnswer.length >= 2 && ans.includes(userAnswer)) { correct = true; break; }
+    }
+
+    if (correct) { scoreA += 2; card.classList.add('correct'); }
+    else { card.classList.add('wrong'); }
+
+    details.push({ q: 'Q' + i, section: 'A', correct: correct, userAnswer: input.value.trim() || '(미응답)', correctAnswer: acceptedAnswers[0] });
+  }
+
+  // Grade Section B
+  for (var i = 1; i <= 5; i++) {
+    var card = document.querySelector('[data-q="b' + i + '"]');
+    var correctVal = card.dataset.answer;
+    var userVal = answers['b' + i] || '';
+    var correct = userVal === correctVal;
+
+    if (correct) scoreB += 2;
+
+    document.querySelectorAll('[data-choice="b' + i + '"]').forEach(function(opt) {
+      if (opt.dataset.val === correctVal) {
+        opt.classList.add(correct ? 'selected-correct' : 'show-correct');
+      }
+      if (opt.dataset.val === userVal && !correct) {
+        opt.classList.add('selected-wrong');
+      }
+    });
+
+    card.classList.add(correct ? 'correct' : 'wrong');
+    var correctText = document.querySelector('[data-choice="b' + i + '"][data-val="' + correctVal + '"]').textContent;
+    var userText = userVal ? document.querySelector('[data-choice="b' + i + '"][data-val="' + userVal + '"]').textContent : '(미응답)';
+    details.push({ q: 'Q' + (i + 5), section: 'B', correct: correct, userAnswer: userText, correctAnswer: correctText });
+  }
+
+  // Grade Section C
+  for (var i = 1; i <= 5; i++) {
+    var card = document.querySelector('[data-q="c' + i + '"]');
+    var correctVal = card.dataset.answer;
+    var userVal = answers['c' + i] || '';
+    var correct = userVal === correctVal;
+
+    if (correct) scoreC += 2;
+
+    document.querySelectorAll('[data-choice="c' + i + '"]').forEach(function(opt) {
+      if (opt.dataset.val === correctVal) {
+        opt.classList.add(correct ? 'selected-correct' : 'show-correct');
+      }
+      if (opt.dataset.val === userVal && !correct) {
+        opt.classList.add('selected-wrong');
+      }
+    });
+
+    card.classList.add(correct ? 'correct' : 'wrong');
+    var correctText = document.querySelector('[data-choice="c' + i + '"][data-val="' + correctVal + '"]').textContent;
+    var userText = userVal ? document.querySelector('[data-choice="c' + i + '"][data-val="' + userVal + '"]').textContent : '(미응답)';
+    details.push({ q: 'Q' + (i + 10), section: 'C', correct: correct, userAnswer: userText, correctAnswer: correctText });
+  }
+
+  var total = scoreA + scoreB + scoreC;
+
+  document.querySelectorAll('.q-input').forEach(function(el) { el.disabled = true; });
+  document.getElementById('submitBtn').disabled = true;
+  document.getElementById('submitBtn').textContent = '제출 완료';
+
+  showResult(total, scoreA, scoreB, scoreC, timeStr, details);
+  saveScore(total, scoreA, scoreB, scoreC, timeStr);
+}
+
+function showResult(total, a, b, c, time, details) {
+  document.getElementById('testScreen').classList.add('hidden');
+  document.getElementById('resultScreen').style.display = 'block';
+
+  document.getElementById('resultName').textContent = studentInfo.school + ' ' + studentInfo.grade + ' ' + studentInfo.name;
+  document.getElementById('resultTestInfo').textContent = '2022 3월 모의고사 어휘 테스트 (22·23·24번) ' + testVersion;
+  document.getElementById('resultScore').textContent = total;
+  document.getElementById('resultTime').textContent = time;
+
+  var grade, gradeClass;
+  if (total >= 28) { grade = 'Excellent 🏆'; gradeClass = 'grade-A'; }
+  else if (total >= 22) { grade = 'Good 👍'; gradeClass = 'grade-B'; }
+  else if (total >= 16) { grade = 'Keep Going 💪'; gradeClass = 'grade-C'; }
+  else { grade = 'Need Practice 📚'; gradeClass = 'grade-D'; }
+
+  var gradeBadge = document.getElementById('resultGrade');
+  gradeBadge.textContent = grade;
+  gradeBadge.className = 'grade-badge ' + gradeClass;
+
+  document.getElementById('scoreA').textContent = a + '/10';
+  document.getElementById('scoreB').textContent = b + '/10';
+  document.getElementById('scoreC').textContent = c + '/10';
+
+  setTimeout(function() {
+    document.getElementById('barA').style.width = (a / 10 * 100) + '%';
+    document.getElementById('barB').style.width = (b / 10 * 100) + '%';
+    document.getElementById('barC').style.width = (c / 10 * 100) + '%';
+  }, 300);
+
+  window._details = details;
+  window._scores = { total: total, a: a, b: b, c: c, time: time };
+}
+
+function showAnswers() {
+  var review = document.getElementById('answerReview');
+  if (!review.classList.contains('hidden')) {
+    review.classList.add('hidden');
+    return;
+  }
+  review.classList.remove('hidden');
+
+  var html = '<div style="font-size:15px; font-weight:700; margin-bottom:12px;">📋 전체 문항 결과</div>';
+  window._details.forEach(function(d) {
+    var icon = d.correct ? '✅' : '❌';
+    var color = d.correct ? 'var(--success)' : 'var(--accent)';
+    html += '<div style="padding:10px 0; border-bottom:1px solid var(--border); font-size:13px;">';
+    html += '<span style="color:' + color + '; font-weight:700;">' + icon + ' ' + d.q + ' [' + d.section + ']</span>';
+    if (!d.correct) {
+      html += '<span style="color:var(--muted);"> 내 답: ' + d.userAnswer + '</span>';
+      html += '<span style="color:var(--success); font-weight:600;"> → 정답: ' + d.correctAnswer + '</span>';
+    }
+    html += '</div>';
+  });
+  review.innerHTML = html;
+}
+
+// ===== SAVE SCORE =====
+function saveScore(total, a, b, c, time) {
+  var scoreData = {
+    name: studentInfo.name,
+    school: studentInfo.school,
+    grade: studentInfo.grade,
+    version: testVersion,
+    scoreA: a,
+    scoreB: b,
+    scoreC: c,
+    total: total,
+    time: time,
+    date: new Date().toLocaleString('ko-KR')
+  };
+
+  try {
+    var scores = JSON.parse(localStorage.getItem('vocabScores') || '[]');
+    scores.push(scoreData);
+    localStorage.setItem('vocabScores', JSON.stringify(scores));
+  } catch(e) { console.log('localStorage unavailable'); }
+
+  sendToGoogleSheets(scoreData);
+}
+
+function sendToGoogleSheets(data) {
+  if (!GOOGLE_SHEET_URL) return;
+  var statusEl = document.getElementById('sheetStatus');
+  if (statusEl) {
+    statusEl.style.display = 'block';
+    statusEl.textContent = '📤 성적 전송 중...';
+    statusEl.style.color = 'var(--muted)';
+  }
+  fetch(GOOGLE_SHEET_URL, {
+    method: 'POST',
+    mode: 'no-cors',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(data)
+  }).then(function() {
+    if (statusEl) {
+      statusEl.textContent = '✅ 성적이 구글 시트에 기록되었습니다!';
+      statusEl.style.color = 'var(--success)';
+    }
+  }).catch(function(err) {
+    console.error('Google Sheets 전송 실패:', err);
+    if (statusEl) {
+      statusEl.textContent = '⚠️ 구글 시트 전송 실패 (카톡으로 보내주세요)';
+      statusEl.style.color = 'var(--warning)';
+    }
+  });
+}
+
+// ===== TEACHER DASHBOARD =====
+function toggleTeacher() {
+  var panel = document.getElementById('teacherPanel');
+  panel.classList.toggle('show');
+  if (panel.classList.contains('show')) { loadTeacherData(); }
+}
+
+function loadTeacherData() {
+  var scores = [];
+  try { scores = JSON.parse(localStorage.getItem('vocabScores') || '[]'); } catch(e) {}
+  var body = document.getElementById('scoreBody');
+  if (scores.length === 0) {
+    body.innerHTML = '<tr><td colspan="8" style="text-align:center; color:var(--muted); padding:24px;">아직 응시한 학생이 없습니다.</td></tr>';
+    document.getElementById('statCount').textContent = '0';
+    document.getElementById('statAvg').textContent = '-';
+    document.getElementById('statHigh').textContent = '-';
+    return;
+  }
+  scores.sort(function(a, b) {
+    if (a.school !== b.school) return a.school.localeCompare(b.school);
+    if (a.grade !== b.grade) return a.grade.localeCompare(b.grade);
+    return a.name.localeCompare(b.name);
+  });
+  body.innerHTML = scores.map(function(s) {
+    return '<tr><td>' + s.name + '</td><td>' + s.school + '</td><td>' + s.grade + '</td><td>' + s.scoreA + '/10</td><td>' + s.scoreB + '/10</td><td>' + s.scoreC + '/10</td><td style="font-weight:700;">' + s.total + '/30</td><td>' + s.time + '</td></tr>';
+  }).join('');
+  var totals = scores.map(function(s) { return s.total; });
+  document.getElementById('statCount').textContent = scores.length;
+  document.getElementById('statAvg').textContent = (totals.reduce(function(a, b) { return a + b; }, 0) / totals.length).toFixed(1);
+  document.getElementById('statHigh').textContent = Math.max.apply(null, totals);
+}
+
+function exportCSV() {
+  var scores = [];
+  try { scores = JSON.parse(localStorage.getItem('vocabScores') || '[]'); } catch(e) {}
+  if (!scores.length) { alert('데이터가 없습니다.'); return; }
+  var csv = '\uFEFF이름,학교,학년,A(한글뜻),B(유반의어),C(영영풀이),총점,소요시간,응시일시\n';
+  scores.forEach(function(s) {
+    csv += s.name + ',' + s.school + ',' + s.grade + ',' + s.scoreA + ',' + s.scoreB + ',' + s.scoreC + ',' + s.total + ',' + s.time + ',' + s.date + '\n';
+  });
+  var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  var link = document.createElement('a');
+  link.href = URL.createObjectURL(blob);
+  link.download = '어휘테스트_성적_' + new Date().toISOString().slice(0, 10) + '.csv';
+  link.click();
+}
+
+function clearAllScores() {
+  if (confirm('정말 모든 성적 데이터를 삭제하시겠습니까?')) {
+    try { localStorage.removeItem('vocabScores'); } catch(e) {}
+    loadTeacherData();
+  }
+}
+
+// ===== KAKAO SHARE =====
+function shareKakao() {
+  var s = window._scores;
+  var msg = '📝 영어 어휘 테스트 결과\n' +
+    '━━━━━━━━━━━━━━━\n' +
+    '👤 ' + studentInfo.name + ' (' + studentInfo.school + ' ' + studentInfo.grade + ')\n' +
+    '📅 2022 3월 모의고사 (22·23·24번) ' + testVersion + '\n' +
+    '━━━━━━━━━━━━━━━\n' +
+    '🏆 총점: ' + s.total + ' / 30점\n\n' +
+    '  A. 한글 뜻 쓰기: ' + s.a + '/10\n' +
+    '  B. 동의어/반의어: ' + s.b + '/10\n' +
+    '  C. 영영풀이: ' + s.c + '/10\n\n' +
+    '⏱ 소요시간: ' + s.time + '\n' +
+    '━━━━━━━━━━━━━━━';
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(msg).then(function() {
+      alert('성적표가 클립보드에 복사되었습니다!\n카카오톡에 붙여넣기 해주세요. 📋');
+    }).catch(function() { fallbackCopy(msg); });
+  } else { fallbackCopy(msg); }
+}
+
+function fallbackCopy(text) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  alert('성적표가 클립보드에 복사되었습니다!\n카카오톡에 붙여넣기 해주세요. 📋');
+}
+
+// ===== DOWNLOAD REPORT =====
+function downloadReport() {
+  var canvas = document.getElementById('reportCanvas');
+  var ctx = canvas.getContext('2d');
+  var W = 600, H = 800;
+  canvas.width = W; canvas.height = H;
+  var s = window._scores;
+
+  ctx.fillStyle = '#1a1a2e';
+  ctx.fillRect(0, 0, W, H);
+
+  var grad = ctx.createLinearGradient(0, 0, W, 0);
+  grad.addColorStop(0, '#e94560');
+  grad.addColorStop(0.5, '#d4a574');
+  grad.addColorStop(1, '#0f3460');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 120, W, 5);
+
+  ctx.fillStyle = 'rgba(255,255,255,0.5)';
+  ctx.font = '14px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText(studentInfo.school + ' ' + studentInfo.grade + ' 영어', W / 2, 50);
+
+  ctx.fillStyle = '#ffffff';
+  ctx.font = 'bold 24px sans-serif';
+  ctx.fillText('Vocabulary Test 성적표', W / 2, 85);
+
+  ctx.fillStyle = 'rgba(255,255,255,0.4)';
+  ctx.font = '12px sans-serif';
+  ctx.fillText('2022학년도 3월 모의고사 · 22번 / 23번 / 24번 · ' + testVersion, W / 2, 110);
+
+  var cardY = 145;
+  ctx.fillStyle = '#ffffff';
+  roundRect(ctx, 30, cardY, W - 60, H - cardY - 30, 16);
+  ctx.fill();
+
+  ctx.fillStyle = '#8a8580';
+  ctx.font = '13px sans-serif';
+  ctx.textAlign = 'left';
+  ctx.fillText(studentInfo.school + ' ' + studentInfo.grade, 60, cardY + 40);
+
+  ctx.fillStyle = '#2b2b2b';
+  ctx.font = 'bold 22px sans-serif';
+  ctx.fillText(studentInfo.name, 60, cardY + 70);
+
+  ctx.textAlign = 'right';
+  ctx.fillStyle = '#e94560';
+  ctx.font = 'bold 56px sans-serif';
+  ctx.fillText(s.total, W - 80, cardY + 70);
+  ctx.fillStyle = '#8a8580';
+  ctx.font = '16px sans-serif';
+  ctx.fillText('/ 30', W - 60, cardY + 70);
+
+  ctx.strokeStyle = '#e8e4df';
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  ctx.moveTo(60, cardY + 95);
+  ctx.lineTo(W - 60, cardY + 95);
+  ctx.stroke();
+
+  var sections = [
+    { label: 'A. 한글 뜻 쓰기', score: s.a, max: 10, color: '#0f3460' },
+    { label: 'B. 동의어/반의어', score: s.b, max: 10, color: '#e94560' },
+    { label: 'C. 영영풀이', score: s.c, max: 10, color: '#d4a574' }
+  ];
+
+  var barY = cardY + 130;
+  sections.forEach(function(sec) {
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#2b2b2b';
+    ctx.font = '14px sans-serif';
+    ctx.fillText(sec.label, 60, barY);
+    ctx.textAlign = 'right';
+    ctx.font = 'bold 14px sans-serif';
+    ctx.fillText(sec.score + ' / ' + sec.max, W - 60, barY);
+    var barW = W - 120;
+    ctx.fillStyle = '#f0ebe6';
+    roundRect(ctx, 60, barY + 10, barW, 12, 6);
+    ctx.fill();
+    ctx.fillStyle = sec.color;
+    var fillW = (sec.score / sec.max) * barW;
+    if (fillW > 0) { roundRect(ctx, 60, barY + 10, fillW, 12, 6); ctx.fill(); }
+    barY += 60;
+  });
+
+  ctx.textAlign = 'left';
+  ctx.fillStyle = '#8a8580';
+  ctx.font = '13px sans-serif';
+  ctx.fillText('⏱ 소요시간: ' + s.time, 60, barY + 20);
+  ctx.textAlign = 'right';
+  ctx.fillText('📅 ' + new Date().toLocaleDateString('ko-KR'), W - 60, barY + 20);
+
+  barY += 55;
+  ctx.textAlign = 'left';
+  ctx.fillStyle = '#2b2b2b';
+  ctx.font = 'bold 14px sans-serif';
+  ctx.fillText('📋 문항별 결과', 60, barY);
+  barY += 25;
+
+  ctx.font = '12px sans-serif';
+  window._details.forEach(function(d) {
+    var icon = d.correct ? '✅' : '❌';
+    ctx.fillStyle = d.correct ? '#2d6a4f' : '#c62828';
+    ctx.fillText(icon + ' ' + d.q + ' [' + d.section + ']', 60, barY);
+    if (!d.correct) {
+      ctx.fillStyle = '#8a8580';
+      ctx.fillText('내 답: ' + d.userAnswer + '  →  정답: ' + d.correctAnswer, 180, barY);
+    }
+    barY += 22;
+  });
+
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#c0bbb5';
+  ctx.font = '10px sans-serif';
+  ctx.fillText('영어 어휘 테스트', W / 2, H - 45);
+
+  var link = document.createElement('a');
+  link.download = '성적표_' + studentInfo.name + '_' + studentInfo.school + '_' + studentInfo.grade + '.png';
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+document.getElementById('teacherPanel').addEventListener('click', function(e) {
+  if (e.target === this) toggleTeacher();
+});
+</script>
+
+<script>
+// 별도 스크립트 블록: 버튼 이벤트 (메인 스크립트 오류와 독립)
+(function() {
+  var btn = document.getElementById('startBtn');
+  if (!btn) return;
+  btn.addEventListener('click', function(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (typeof startTest === 'function') {
+      startTest();
+    } else {
+      // 메인 스크립트가 로드 안 됐을 때 비상 처리
+      var errEl = document.getElementById('loginError');
+      if (errEl) {
+        errEl.textContent = '페이지를 새로고침 해주세요. (스크립트 로드 실패)';
+        errEl.style.display = 'block';
+      }
+    }
+  });
+  // iOS touchend 백업
+  btn.addEventListener('touchend', function(e) {
+    e.preventDefault();
+    btn.click();
+  }, { passive: false });
+})();
+</script>
+</body>
+</html>
